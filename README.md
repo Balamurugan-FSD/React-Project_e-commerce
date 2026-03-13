@@ -36,7 +36,7 @@ This project is a React-based E-commerce application using Vite, Tailwind CSS, a
     -   Login with any account (for demo purposes, functionality is role-based but registration defaults to 'user').
     -   To enable admin features, manually edit `db.json` and change a user's role to `"admin"`.
     -   Admin Dashboard allows adding, editing, and deleting products.
--   **Antigravity UI**: Smooth hover effects on product cards.
+-  Smooth hover effects on product cards.
 
 ## Project Structure
 
